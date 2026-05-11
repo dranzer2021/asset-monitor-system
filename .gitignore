@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Backend
+asset-monitor-backend/target/
+asset-monitor-backend/.mvn/
+asset-monitor-backend/*.iml
+
+# Frontend
+asset-monitor-frontend/node_modules/
+asset-monitor-frontend/dist/
+
+# IDE
+.idea/
+.vscode/
+
+# Env
+.env
